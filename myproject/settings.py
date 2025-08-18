@@ -25,8 +25,14 @@ SECRET_KEY = 'django-insecure-g!epyr+tsvu#n@wx!k#wmlzi$tyhxw+=tajvbzxr@$*tqqux(-
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = False
 
-ALLOWED_HOSTS = ['zainab123.pythonanywhere.com']
+ALLOWED_HOSTS = ['*','zainab123.pythonanywhere.com']
+CSRF_TRUSTED_ORIGINS = ['https://zainab123.pythonanywhere.com']
 
+STATIC_URL = '/static/'
+STATIC_ROOT = BASE_DIR / 'staticfiles'
+
+MEDIA_URL = '/media/'
+MEDIA_ROOT = BASE_DIR / 'media'
 
 # Application definition
 
