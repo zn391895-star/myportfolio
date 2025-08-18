@@ -23,7 +23,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = 'django-insecure-g!epyr+tsvu#n@wx!k#wmlzi$tyhxw+=tajvbzxr@$*tqqux(-'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = False
+DEBUG = True
 
 ALLOWED_HOSTS = ['*','zainab123.pythonanywhere.com']
 CSRF_TRUSTED_ORIGINS = ['https://zainab123.pythonanywhere.com']
@@ -133,3 +133,4 @@ STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')    # for collectstatic
 # https://docs.djangoproject.com/en/5.0/ref/settings/#default-auto-field
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
+
